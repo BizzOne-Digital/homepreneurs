@@ -1,4 +1,5 @@
 import Link from "next/link";
+import OwnershipCTA from "@/components/OwnershipCTA";
 
 export default function EcoPanelsPage() {
   return (
@@ -73,6 +74,7 @@ export default function EcoPanelsPage() {
           <Link href="/contact" className="reveal reveal-up delay-100" style={{ background: "#0D0D0D", color: "#F5C518", fontWeight: 700, padding: "1rem 2.5rem", textDecoration: "none", fontSize: "1rem" }}>Apply Now →</Link>
         </div>
       </section>
+      <OwnershipCTA />
     </>
   );
 }

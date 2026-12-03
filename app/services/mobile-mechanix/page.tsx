@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import OwnershipCTA from "@/components/OwnershipCTA";
 
 const features = [
   { title: "Seasonal Tire Rotation", desc: "Customers book online, you go to them. No shop, no overhead." },
@@ -146,6 +147,7 @@ export default function MobileMechanixPage() {
           </div>
         </div>
       </section>
+      <OwnershipCTA />
     </>
   );
 }

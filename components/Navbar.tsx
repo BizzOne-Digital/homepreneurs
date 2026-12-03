@@ -43,14 +43,13 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop Nav */}
-        <nav style={{ display: "flex", alignItems: "center", gap: "2rem" }} className="desktop-nav">
+        <nav style={{ display: "flex", alignItems: "center", gap: "1.6rem" }} className="desktop-nav">
           <Link href="/" style={navLink}>Home</Link>
-          <Link href="/about" style={navLink}>About</Link>
           <div style={{ position: "relative" }}
             onMouseEnter={() => setServicesOpen(true)}
             onMouseLeave={() => setServicesOpen(false)}>
             <button style={{ ...navLink, background: "none", border: "none", cursor: "pointer", display: "flex", alignItems: "center", gap: "4px" }}>
-              Services
+              Opportunities
               <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
                 <path d="M2 4L6 8L10 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
               </svg>
@@ -67,8 +66,10 @@ export default function Navbar() {
               </div>
             )}
           </div>
-          <Link href="/pricing" style={navLink}>Pricing</Link>
-          <Link href="/quiz" style={navLink}>Find My Match</Link>
+          <Link href="/about" style={navLink}>Why HOMEpreneurs</Link>
+          <Link href="/faq" style={navLink}>FAQ</Link>
+          <Link href="/blog" style={navLink}>Blog</Link>
+          <Link href="/manifesto" style={navLink}>Manifesto</Link>
           <Link href="/contact" style={{ ...navLink }}>
             <span className="btn-yellow" style={{ padding: "0.5rem 1.2rem", fontSize: "0.85rem" }}>Get Started</span>
           </Link>
@@ -89,11 +90,14 @@ export default function Navbar() {
         <div style={{ background: "#0D0D0D", borderTop: "1px solid rgba(245,197,24,0.2)", padding: "1rem 1.5rem 2rem" }}>
           {[
             { label: "Home", href: "/" },
-            { label: "About", href: "/about" },
+            ...services.map(s => ({ label: s.name, href: s.href })),
+            { label: "Why HOMEpreneurs", href: "/about" },
+            { label: "FAQ", href: "/faq" },
+            { label: "Blog", href: "/blog" },
+            { label: "Manifesto", href: "/manifesto" },
             { label: "Pricing", href: "/pricing" },
             { label: "Find My Match", href: "/quiz" },
             { label: "Contact", href: "/contact" },
-            ...services.map(s => ({ label: s.name, href: s.href })),
           ].map(item => (
             <Link key={item.href} href={item.href} onClick={() => setOpen(false)}
               style={{ display: "block", padding: "0.75rem 0", color: "#F9F7F2", textDecoration: "none", fontSize: "1rem", borderBottom: "1px solid rgba(255,255,255,0.06)", fontWeight: 600 }}>
@@ -105,7 +109,7 @@ export default function Navbar() {
       )}
 
       <style>{`
-        @media (max-width: 900px) {
+        @media (max-width: 1150px) {
           .desktop-nav { display: none !important; }
           .mobile-menu-btn { display: block !important; }
         }

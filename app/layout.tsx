@@ -6,8 +6,8 @@ import ScrollReveal from "@/components/ScrollReveal";
 import ReferralTracker from "@/components/ReferralTracker";
 
 export const metadata: Metadata = {
-  title: "Homepreneurs™ — Build Your Own Income-Producing Business",
-  description: "A new alternative to traditional franchising. Real home-based businesses under $50K with proven systems, low overhead, and full freedom.",
+  title: "HOMEpreneurs™ — Invest In A Business. Not A Building.",
+  description: "The anti-franchise business ownership ecosystem. Own territory, build recurring revenue, and run a proven home-based business without the overhead of traditional franchising.",
   keywords: "franchise alternative, home business opportunity, low cost franchise, business licensing, homepreneur",
 };
 

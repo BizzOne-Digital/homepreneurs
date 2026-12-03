@@ -81,10 +81,11 @@ const services = [
 ];
 
 const audiences = [
-  { icon: <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4l2.5 7H23l-5.5 4 2 7L14 18l-5.5 4 2-7L5 11h6.5L14 4z" stroke="#F5C518" strokeWidth="1.5" strokeLinejoin="round"/></svg>, title: "Veterans", desc: "Built for discipline and execution — your training is your competitive edge." },
-  { icon: <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4C10 4 7 7 7 11c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z" stroke="#F5C518" strokeWidth="1.5"/><circle cx="14" cy="11" r="2.5" fill="#6AAB00"/></svg>, title: "Injured Trades Pros", desc: "Pivot without losing your expertise. These businesses work on your terms." },
-  { icon: <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="6" width="20" height="16" rx="2" stroke="#F5C518" strokeWidth="1.5"/><path d="M4 11h20M9 16h4M9 19h6" stroke="#6AAB00" strokeWidth="1.5" strokeLinecap="round"/></svg>, title: "Downsized Professionals", desc: "Corporate experience becomes your biggest asset. You already know how to run things." },
-  { icon: <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="10" r="4" stroke="#F5C518" strokeWidth="1.5"/><path d="M6 24c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="#F5C518" strokeWidth="1.5" strokeLinecap="round"/><path d="M20 8l4 2M20 12l4-2" stroke="#6AAB00" strokeWidth="1.5" strokeLinecap="round"/></svg>, title: "Franchise Seekers", desc: "Traditional franchising too expensive or rigid? Same proven systems, a fraction of the cost." },
+  { icon: <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="6" width="20" height="16" rx="2" stroke="#F5C518" strokeWidth="1.5"/><path d="M4 11h20M9 16h4M9 19h6" stroke="#6AAB00" strokeWidth="1.5" strokeLinecap="round"/></svg>, title: "Corporate Professionals", tagline: "Turn experience into ownership.", desc: "You've built businesses for others long enough. Now it's time to build one for yourself." },
+  { icon: <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4C10 4 7 7 7 11c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z" stroke="#F5C518" strokeWidth="1.5"/><circle cx="14" cy="11" r="2.5" fill="#6AAB00"/></svg>, title: "Tradespeople & Skilled Operators", tagline: "Turn skills into a business.", desc: "Turn decades of experience into ownership, income, and long-term value." },
+  { icon: <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="10" r="4" stroke="#F5C518" strokeWidth="1.5"/><path d="M6 24c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="#F5C518" strokeWidth="1.5" strokeLinecap="round"/><path d="M20 8l4 2M20 12l4-2" stroke="#6AAB00" strokeWidth="1.5" strokeLinecap="round"/></svg>, title: "Franchise Shoppers", tagline: "Get the systems without the restrictions.", desc: "Get the systems and support you're looking for without the overhead, restrictions, and expensive build-outs." },
+  { icon: <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4l2.5 7H23l-5.5 4 2 7L14 18l-5.5 4 2-7L5 11h6.5L14 4z" stroke="#F5C518" strokeWidth="1.5" strokeLinejoin="round"/></svg>, title: "Retirees & Empty Nesters", tagline: "Build your next chapter.", desc: "Retirement doesn't have to mean slowing down. It can mean building something that's truly yours." },
+  { icon: <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4l2.5 7H23l-5.5 4 2 7L14 18l-5.5 4 2-7L5 11h6.5L14 4z" stroke="#6AAB00" strokeWidth="1.5" strokeLinejoin="round"/></svg>, title: "Existing Business Owners", tagline: "Create multiple income streams.", desc: "Add complementary revenue streams and grow without starting from scratch." },
 ];
 
 export default function Home() {
@@ -129,18 +130,17 @@ export default function Home() {
 
         <div className="container-xl section-pad" style={{ paddingTop: "5rem", paddingBottom: "5rem", position: "relative", zIndex: 1 }}>
           <div className="animate-fade-up" style={{ maxWidth: "640px", margin: "0 auto", textAlign: "center" }}>
-            <div className="tag" style={{ marginBottom: "1.5rem" }}>A New Class of Entrepreneur</div>
+            <div className="tag" style={{ marginBottom: "1.5rem" }}>The Anti-Franchise Movement</div>
             <h1 className="display-heading" style={{ color: "#F9F7F2", marginBottom: "1.5rem" }}>
-              Build a Real Business.<br />
-              <span style={{ color: "#F5C518" }}>On Your Terms.</span><br />
-              <span style={{ color: "#6AAB00" }}>Under $50K.</span>
+              Invest In A Business.<br />
+              <span style={{ color: "#F5C518" }}>Not A Building.</span>
             </h1>
             <p style={{ fontSize: "1.1rem", color: "#9E9E9E", lineHeight: 1.8, marginBottom: "2.5rem", maxWidth: "480px", margin: "0 auto 2.5rem" }}>
-              The Homepreneurs™ EcoSystem is a proven alternative to traditional franchising — home-based businesses built for fast cashflow, no equipment, and zero rigid rules.
+              Own your territory. Build recurring revenue. Keep your freedom. HOMEpreneurs™ gives you proven, home-based businesses without the overhead, royalties, and restrictions of traditional franchising.
             </p>
             <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", justifyContent: "center" }}>
-              <Link href="/contact" className="btn-yellow">Get Your Business →</Link>
-              <Link href="/about" className="btn-outline">Learn More</Link>
+              <Link href="/contact" className="btn-yellow">Book a Discovery Call →</Link>
+              <Link href="/manifesto" className="btn-outline">Read the Manifesto</Link>
             </div>
             <Link href="/quiz" style={{ display: "inline-block", marginTop: "1.25rem", color: "#F5C518", fontWeight: 700, fontSize: "0.9rem", textDecoration: "underline" }}>Not sure which one? Take the 60-second quiz →</Link>
           </div>
@@ -211,13 +211,14 @@ export default function Home() {
         <div className="container-xl">
           <div style={{ textAlign: "center", marginBottom: "3.5rem" }}>
             <div className="section-label reveal reveal-up" style={{ marginBottom: "1rem" }}>Who It's For</div>
-            <h2 className="display-heading reveal reveal-up delay-100" style={{ color: "#F9F7F2" }}>Built for People Who<br /><span style={{ color: "#F5C518" }}>Are Ready to Own Something</span></h2>
+            <h2 className="display-heading reveal reveal-up delay-100" style={{ color: "#F9F7F2" }}>Built for People Who Want<br /><span style={{ color: "#F5C518" }}>More Than a Paycheque</span></h2>
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "1.5rem" }}>
             {audiences.map((a, i) => (
               <div key={a.title} className={`card-dark stripe-accent reveal reveal-up ${["","delay-100","delay-200","delay-300","delay-400"][i % 5]}`} style={{ paddingLeft: "2rem" }}>
                 <div style={{ marginBottom: "1.2rem" }}>{a.icon}</div>
-                <h3 style={{ fontSize: "1.1rem", fontWeight: 800, color: "#F9F7F2", marginBottom: "0.75rem" }}>{a.title}</h3>
+                <h3 style={{ fontSize: "1.1rem", fontWeight: 800, color: "#F9F7F2", marginBottom: "0.4rem" }}>{a.title}</h3>
+                <p style={{ fontSize: "0.85rem", fontWeight: 700, color: "#F5C518", marginBottom: "0.75rem" }}>{a.tagline}</p>
                 <p style={{ fontSize: "0.9rem", color: "#9E9E9E", lineHeight: 1.75 }}>{a.desc}</p>
               </div>
             ))}
@@ -226,12 +227,12 @@ export default function Home() {
       </section>
 
       {/* SERVICES */}
-      <section className="section-pad" style={{ background: "#F9F7F2" }}>
+      <section id="opportunities" className="section-pad" style={{ background: "#F9F7F2" }}>
         <div className="container-xl">
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginBottom: "3rem", flexWrap: "wrap", gap: "1rem" }}>
             <div className="reveal reveal-up">
-              <div className="section-label" style={{ marginBottom: "1rem" }}>Our Services</div>
-              <h2 className="display-heading" style={{ color: "#0D0D0D" }}>5 Businesses.<br /><span style={{ color: "#6AAB00" }}>One EcoSystem.</span></h2>
+              <div className="section-label" style={{ marginBottom: "1rem" }}>Opportunities</div>
+              <h2 className="display-heading" style={{ color: "#0D0D0D" }}>Own the Territory.<br /><span style={{ color: "#6AAB00" }}>Build Recurring Revenue.</span></h2>
             </div>
             <Link href="/services/mobile-mechanix" className="reveal reveal-fade" style={{ color: "#6AAB00", textDecoration: "none", fontWeight: 700, fontSize: "0.9rem" }}>View All →</Link>
           </div>
@@ -263,9 +264,9 @@ export default function Home() {
         <div className="container-xl" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "2rem" }}>
           <div className="reveal reveal-up">
             <h2 style={{ fontSize: "clamp(1.8rem,4vw,3rem)", fontWeight: 900, color: "#0D0D0D", lineHeight: 1.1, letterSpacing: "-0.03em" }}>
-              Ready to Stop Working<br />for Someone Else?
+              Ready to Own<br />Something Real?
             </h2>
-            <p style={{ fontSize: "1rem", color: "#333", marginTop: "0.75rem" }}>Own more than one business. Build stacked income. Under $50K each.</p>
+            <p style={{ fontSize: "1rem", color: "#333", marginTop: "0.75rem" }}>Build income-producing businesses without the overhead, restrictions, and massive startup costs of traditional franchises.</p>
           </div>
           <div className="reveal reveal-up delay-100" style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}>
             <Link href="/contact" style={{ background: "#0D0D0D", color: "#F5C518", fontWeight: 700, padding: "1rem 2rem", textDecoration: "none", fontSize: "1rem", clipPath: "polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px))" }}>

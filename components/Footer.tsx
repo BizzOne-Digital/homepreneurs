@@ -18,17 +18,17 @@ export default function Footer() {
               </div>
             </div>
             <p style={{ fontSize: "0.9rem", color: "#9E9E9E", lineHeight: 1.7, maxWidth: "260px" }}>
-              A new class of entrepreneur building real, income-producing businesses using proven systems and low overhead.
+              Invest in a Business. Not a Building.™ The anti-franchise path to real, income-producing business ownership.
             </p>
           </div>
           <div>
             <p style={{ fontSize: "0.7rem", letterSpacing: "0.2em", fontWeight: 700, color: "#F5C518", marginBottom: "1.2rem", textTransform: "uppercase" }}>Company</p>
-            {[["Home", "/"], ["About", "/about"], ["Pricing", "/pricing"], ["Contact", "/contact"]].map(([l, h]) => (
+            {[["Home", "/"], ["Why HOMEpreneurs", "/about"], ["FAQ", "/faq"], ["Blog", "/blog"], ["Manifesto", "/manifesto"], ["Pricing", "/pricing"], ["Find My Match", "/quiz"], ["Contact", "/contact"]].map(([l, h]) => (
               <Link key={h} href={h} style={{ display: "block", color: "#9E9E9E", textDecoration: "none", fontSize: "0.9rem", marginBottom: "0.6rem" }}>{l}</Link>
             ))}
           </div>
           <div>
-            <p style={{ fontSize: "0.7rem", letterSpacing: "0.2em", fontWeight: 700, color: "#F5C518", marginBottom: "1.2rem", textTransform: "uppercase" }}>Our Services</p>
+            <p style={{ fontSize: "0.7rem", letterSpacing: "0.2em", fontWeight: 700, color: "#F5C518", marginBottom: "1.2rem", textTransform: "uppercase" }}>Opportunities</p>
             {[
               ["Poo Be Gone", "/services/poo-be-gone"],
               ["Porch Pirates", "/services/porch-pirates"],
